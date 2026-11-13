@@ -13,3 +13,7 @@ Duration::Duration(int minutes, int seconds)
     m_total_seconds = total_seconds;
 }
 
+int Duration::total_seconds() const
+{
+    return m_total_seconds;
+}
