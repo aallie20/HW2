@@ -52,3 +52,16 @@ Duration Playlist::total_length() const
 
     return total;
 }
+
+const Track* Playlist::find_track(const std::string& title) const
+{
+    for (int index = 0; index < m_count; ++index)
+    {
+        if (m_tracks[index].title == title)
+        {
+            return &m_tracks[index];
+        }
+    }
+
+    return nullptr;
+}
