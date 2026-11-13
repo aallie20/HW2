@@ -16,3 +16,22 @@ Playlist::~Playlist()
 {
     delete[] m_tracks;
 }
+
+bool Playlist::add_track(const Track& track)
+{
+    if (m_count >= m_capacity)
+    {
+        return false;
+    }
+
+    // Reject tracks with empty titles to preserve invariants.
+    if (track.title.empty())
+    {
+        return false;
+    }
+
+    m_tracks[m_count] = track;
+    ++m_count;
+
+    return true;
+}
