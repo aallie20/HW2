@@ -43,4 +43,12 @@ private:
     int m_total_seconds;
 };
 
+    /**
+    * @brief Writes a duration as m:ss.
+    * @param out Output stream.
+    * @param d Duration to write.
+    * @return The output stream.
+    */
+    std::ostream& operator<<(std::ostream& out, const Duration& d);
+
 #endif
