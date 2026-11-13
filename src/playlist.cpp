@@ -41,3 +41,14 @@ int Playlist::size() const
     return m_count;
 }
 
+Duration Playlist::total_length() const
+{
+    Duration total;
+
+    for (int index = 0; index < m_count; ++index)
+    {
+        total = total + m_tracks[index].length;
+    }
+
+    return total;
+}
