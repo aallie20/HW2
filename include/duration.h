@@ -32,6 +32,13 @@ public:
      */
     Duration operator+(const Duration& other) const;
 
+    /**
+     * @brief Compares two durations for equality.
+     * @param other The duration to compare against.
+     * @return True if both durations have the same total seconds.
+     */
+    bool operator==(const Duration& other) const;
+
 private:
     int m_total_seconds;
 };
