@@ -35,3 +35,9 @@ bool Playlist::add_track(const Track& track)
 
     return true;
 }
+
+int Playlist::size() const
+{
+    return m_count;
+}
+
