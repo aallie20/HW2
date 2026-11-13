@@ -25,6 +25,13 @@ public:
      */
     int total_seconds() const;
 
+    /**
+     * @brief Adds two durations together.
+     * @param other The duration to add.
+     * @return A new Duration containing the sum.
+     */
+    Duration operator+(const Duration& other) const;
+
 private:
     int m_total_seconds;
 };
